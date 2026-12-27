@@ -1,0 +1,5 @@
+speciesnet==5.0.7
+kagglehub
+streamlit>=1.40,<2
+pandas>=2,<3
+Pillow>=10
